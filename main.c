@@ -80,7 +80,10 @@ int secim;
 
         if (scanf("%d", &secim) != 1) {
         printf("Hatali giris! Lutfen sayi giriniz.\n");
-        return 1;
+
+        while (getchar() != '\n');
+
+        secim = 0;
         }
 
         switch (secim) {
