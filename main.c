@@ -14,16 +14,28 @@ int main() {
     printf("--- ELEKTROMOBIL GUVENLIK KONTROLU ---\n");
 
     printf("Batarya Sicakligi (C): ");
-    scanf("%f", &sicaklik);
+    if (scanf("%f", &sicaklik) != 1) {
+    printf("Hatali sicaklik girisi!\n");
+    return 1;
+}
 
     printf("Sarj Yuzdesi (0-100): ");
-    scanf("%d", &sarj);
+    if (scanf("%d", &sarj) != 1) {
+    printf("Hatali sarj girisi!\n");
+    return 1;
+}
 
     printf("Kapi Durumu (A/K): ");
-    scanf(" %c", &kapi_durumu);
+    if (scanf(" %c", &kapi_durumu) != 1) {
+    printf("Hatali kapi girisi!\n");
+    return 1;
+}
 
     printf("Fren Pedali (1: Basili, 0: Basili Degil): ");
-    scanf("%d", &fren_pedali);
+    if (scanf("%d", &fren_pedali) != 1) {
+    printf("Hatali fren girisi!\n");
+    return 1;
+}
 
     if (sicaklik < -100 || sicaklik > 200) {
     printf("Hatali sicaklik sensor verisi!\n");

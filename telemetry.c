@@ -86,7 +86,8 @@ void gaza_bas()
         hizlanma_sayisi++;
     }
 
-    printf("[BILGI] Gaza basildi. Arac %.1f km/s hizlandi.\n", artis);
+    printf("[BILGI] Gaza basildi. Arac %.1f km/s hizlandi. Motor: %.1f C, Batarya: %.1f C\n",
+       artis, motor_sicakligi, batarya_sicakligi);
 
     // Kritik sicaklik kontrolu
     if (motor_sicakligi > 90.0f || batarya_sicakligi > 70.0f)
@@ -142,7 +143,8 @@ void frene_bas()
         yavaslama_sayisi++;
     }
 
-    printf("[BILGI] Frene basildi. Arac %.1f km/s yavasladi.\n", azalis);
+    printf("[BILGI] Frene basildi. Arac %.1f km/s yavasladi. Motor: %.1f C, Batarya: %.1f C\n",
+       azalis, motor_sicakligi, batarya_sicakligi);
 }
 
 
